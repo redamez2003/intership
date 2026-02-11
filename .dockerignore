@@ -1,0 +1,7 @@
+# Fichiers à ignorer
+target/
+.git/
+*.iml
+.idea/
+*.md
+*.log
